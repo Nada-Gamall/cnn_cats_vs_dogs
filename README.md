@@ -1,0 +1,1 @@
+CNN Image Classifier: Built a 3-layer Convolutional Neural Network from scratch using TensorFlow/Keras to classify cats vs. dogs. Features full preprocessing pipeline, GPU-accelerated training, and interactive image prediction. Demonstrates core deep learning and computer vision competencies.
